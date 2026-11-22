@@ -2331,10 +2331,10 @@ magic-string@^0.30.0, magic-string@^0.30.17:
   dependencies:
     "@jridgewell/sourcemap-codec" "^1.5.5"
 
-maritime-ui@0.1.145:
-  version "0.1.145"
-  resolved "https://registry.yarnpkg.com/maritime-ui/-/maritime-ui-0.1.145.tgz#ffab377b895a332d6d241c3cb2a986c115b151f8"
-  integrity sha512-2EHrMJasq/TrRIwSxi5FInJ/NQRCWRhzOvtAG7KtOUt2cUDuaZXNEIy0FNqVWRh6ejCn7iJ+UAIBOg/XcN26BA==
+maritime-ui@0.1.149:
+  version "0.1.149"
+  resolved "https://registry.yarnpkg.com/maritime-ui/-/maritime-ui-0.1.149.tgz#2e7369bc30d07595b06b9da3a45258efbd96f790"
+  integrity sha512-4qLv0Ag3ALKllIHNXDii0re2ABhf7/510s8TBtbMGPLIKclC8m5MtUqBYcUxBCA3EtnzLBjozleESprLlVVCWg==
   dependencies:
     clsx "^2.1.1"
     dayjs "^1.11.21"
