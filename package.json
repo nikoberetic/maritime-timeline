@@ -42,7 +42,7 @@
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^5.1.1",
     "dayjs": "^1.11.21",
-    "maritime-ui": "0.1.149",
+    "maritime-ui": "0.1.151",
     "prettier": "^3.7.4",
     "react": "^19.2.3",
     "react-dom": "^19.2.3",
