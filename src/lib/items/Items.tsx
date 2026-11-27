@@ -257,7 +257,8 @@ export default class Items<
 
                 itemRenderer={(props) => {
                   const { item, getItemProps } = props;
-                  const original = getItemProps({});
+                  // `key` ne sme kroz spread (React 19 upozorenje), ide posebno
+                  const { key, ...original } = getItemProps({});
                   // console.log('original', original);
 
                   // get dimensions from sortedDimensionItems
@@ -317,6 +318,7 @@ export default class Items<
 
                   return (
                     <div
+                      key={key}
                       {...original}
                       style={{
                         ...original.style,
